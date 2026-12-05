@@ -5,13 +5,15 @@
 We answer the rank-nine example in Problem 1 of Jin, Ning, Xu and Duan (arXiv:2611.19070v1, §4, p. 18) by giving an optimal 27-dimensional code on [[2,3,4,4]]₃ over every finite field. Grouped Frobenius interpolation constructs nested optimal codes at all admissible distances for two larger families of square block Ferrers diagrams, and for two unequal short columns at block size one.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24766672](https://doi.org/10.5281/zenodo.24766672)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24766671](https://doi.org/10.5281/zenodo.24766671)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [jin-ning-xu-duan-2026-ferrers-rank-nine-example](https://mathesis-omega-research.apps.chrono-ai.fun/papers/jin-ning-xu-duan-2026-ferrers-rank-nine-example?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/jin-ning-xu-duan-2026-ferrers-rank-nine-example?version=3
+Haobo Ma, Wenlin Zhang (2026). The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances. Mathesis, version 3. https://doi.org/10.5281/zenodo.24766672
 
 ## Statement progress
 

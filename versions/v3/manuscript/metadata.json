@@ -1,0 +1,23 @@
+{
+  "id": "jin-ning-xu-duan-2026-ferrers-rank-nine-example",
+  "revision": 3,
+  "problem_ids": [
+    "jin-ning-xu-duan-2026-ferrers-rank-nine-example"
+  ],
+  "topic": "The optimal rank-distance-nine Ferrers code example in Jin, Ning, Xu and Duan, arXiv:2611.19070v1, §4, Problem 1",
+  "title": "The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer the rank-nine example in Problem 1 of Jin, Ning, Xu and Duan (arXiv:2611.19070v1, §4, p. 18) by giving an optimal 27-dimensional code on [[2,3,4,4]]₃ over every finite field. Grouped Frobenius interpolation constructs nested optimal codes at all admissible distances for two larger families of square block Ferrers diagrams, and for two unequal short columns at block size one.",
+  "summary": "The Lean declaration problem1_rank_nine covers block size three, distance nine and odd q > 3, including exact distance and optimality. The written proof covers the broader diagram families and all finite fields. Binary checks compute supported generators, dimensions and target-rank witnesses at 59 block-size/distance pairs over four height patterns; the original pattern at block size one is checked exhaustively.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/Combinatorics/SubspaceCodes/FerrersRankNine.lean#L479"
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 62165,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "996483734c4e35a260ad9b9b2ded488ba03fe68ab46e373191ed972927f3ff2d",
+      "sha256": "996483734c4e35a260ad9b9b2ded488ba03fe68ab46e373191ed972927f3ff2d"
+    },
+    "source": {
+      "bytes": 11461,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "363848cce3a0cdd7b482bfaab94ddc2bf63841e1696dea849f17eb6fc71790ff",
+      "sha256": "363848cce3a0cdd7b482bfaab94ddc2bf63841e1696dea849f17eb6fc71790ff"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the rank-nine example in Problem 1 of Jin, Ning, Xu and Duan (arXiv:2611.19070v1, §4, p. 18) by giving an optimal 27-dimensional code on [[2,3,4,4]]₃ over every finite field. Grouped Frobenius interpolation constructs nested optimal codes at all admissible distances for two larger families of square block Ferrers diagrams, and for two unequal short columns at block size one.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/Combinatorics/SubspaceCodes/FerrersRankNine.lean#L479"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 62165,
+      "sha256": "996483734c4e35a260ad9b9b2ded488ba03fe68ab46e373191ed972927f3ff2d",
+      "url": "/api/v1/collected-papers/jin-ning-xu-duan-2026-ferrers-rank-nine-example/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-05T10:30:30.295218477Z",
+    "record": "jin-ning-xu-duan-2026-ferrers-rank-nine-example",
+    "repository_name": "10.5281-zenodo.24766671-the-rank-nine-ferrers-question-of-jin-ning-xu-and-duan-two-families-at-all",
+    "source": {
+      "bytes": 11461,
+      "sha256": "363848cce3a0cdd7b482bfaab94ddc2bf63841e1696dea849f17eb6fc71790ff",
+      "url": "/api/v1/collected-papers/jin-ning-xu-duan-2026-ferrers-rank-nine-example/files/source?version=3"
+    },
+    "title": "The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-05T10:30:30.295218477Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "jin-ning-xu-duan-2026-ferrers-rank-nine-example"
+  }
+}

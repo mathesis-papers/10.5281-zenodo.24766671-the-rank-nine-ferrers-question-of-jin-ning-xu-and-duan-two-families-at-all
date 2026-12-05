@@ -1,0 +1,27 @@
+q=2 e=1 d=1: support and dimension 13; rank 1 witness; all 8191 nonzero words: minimum rank 1
+q=2 e=1 d=2: support and dimension 9; rank 2 witness; all 511 nonzero words: minimum rank 2
+q=2 e=1 d=3: support and dimension 5; rank 3 witness; all 31 nonzero words: minimum rank 3
+q=2 e=1 d=4: support and dimension 2; rank 4 witness; all 3 nonzero words: minimum rank 4
+q=2 e=2 d=1: support and dimension 52; rank 1 witness
+q=2 e=2 d=2: support and dimension 44; rank 2 witness
+q=2 e=2 d=3: support and dimension 36; rank 3 witness
+q=2 e=2 d=4: support and dimension 28; rank 4 witness
+q=2 e=2 d=5: support and dimension 20; rank 5 witness
+q=2 e=2 d=6: support and dimension 14; rank 6 witness
+q=2 e=2 d=7: support and dimension 8; rank 7 witness
+q=2 e=2 d=8: support and dimension 4; rank 8 witness
+q=2 e=3 d=1: support and dimension 117; rank 1 witness
+q=2 e=3 d=2: support and dimension 105; rank 2 witness
+q=2 e=3 d=3: support and dimension 93; rank 3 witness
+q=2 e=3 d=4: support and dimension 81; rank 4 witness
+q=2 e=3 d=5: support and dimension 69; rank 5 witness
+q=2 e=3 d=6: support and dimension 57; rank 6 witness
+q=2 e=3 d=7: support and dimension 45; rank 7 witness
+q=2 e=3 d=8: support and dimension 36; rank 8 witness
+q=2 e=3 d=9: support and dimension 27; rank 9 witness
+q=2 e=3 d=10: support and dimension 18; rank 10 witness
+q=2 e=3 d=11: support and dimension 12; rank 11 witness
+q=2 e=3 d=12: support and dimension 6; rank 12 witness
+q=2 e=1, heights=[3, 4, 5, 5, 5]: support, systematic dimension and rank witnesses at all 5 distances
+q=2 e=2, heights=[6, 8, 12, 12, 12, 12]: support, systematic dimension and rank witnesses at all 12 distances
+q=2 e=2, heights=[6, 12, 14, 18, 18, 18, 18, 18, 18]: support, systematic dimension and rank witnesses at all 18 distances

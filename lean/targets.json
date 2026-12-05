@@ -1,0 +1,12 @@
+{
+  "schema": "mathesis.paper-targets.v1",
+  "repository": "mathesis-papers/10.5281-zenodo.24766671-the-rank-nine-ferrers-question-of-jin-ning-xu-and-duan-two-families-at-all",
+  "branch": "main",
+  "harness_revision": "7eccaaf39cfc136b7ac516f7017cc637c55c3c5f",
+  "auto_merge": false,
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "targets": {}
+}

@@ -1,0 +1,56 @@
+{
+  "harness_revision": "7eccaaf39cfc136b7ac516f7017cc637c55c3c5f",
+  "initial_files": {
+    ".github/workflows/paper-proof.yml": {
+      "mode": "100644",
+      "sha256": "483660db89755030771b65ce7e842ed198e212223d1c39be8f92f0c50229dc11"
+    },
+    ".github/workflows/paper-publish.yml": {
+      "mode": "100644",
+      "sha256": "9f050750f54488955c2311d2c1a05a0c5e2ab4ad60ea30c9af37fe98ecccfb24"
+    },
+    "lean/.gitignore": {
+      "mode": "100644",
+      "sha256": "a69e5dd24957c94585eb2805f2354cf6ad466526891d8b5cfd2c07a2b75fd9b2"
+    },
+    "lean/PROOF_SUBMISSION.md": {
+      "mode": "100644",
+      "sha256": "71467582762e1e38664ce62f07604ad8daee260bfc13ee4d90762a32567baade"
+    },
+    "lean/PROPOSITION.md": {
+      "mode": "100644",
+      "sha256": "2623c4020d1a73ff67f167aa7faa519804ecfe6a31db0834673bc4ae67ea3711"
+    },
+    "lean/README.md": {
+      "mode": "100644",
+      "sha256": "15ff1a123e6653e7bfd95ec0a206fdaf80130a3d558b2898b1accedc3637fe05"
+    },
+    "lean/environment/lake-manifest.json": {
+      "mode": "100644",
+      "sha256": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed"
+    },
+    "lean/environment/lakefile.toml": {
+      "mode": "100644",
+      "sha256": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b"
+    },
+    "lean/environment/lean-toolchain": {
+      "mode": "100644",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "lean/targets.json": {
+      "mode": "100644",
+      "sha256": "91470efb3761154f1f1826aad1f11fab85c3791194b8a441be1f2e91a2e2ee9a"
+    }
+  },
+  "manuscript": {
+    "repository": "mathesis-papers/10.5281-zenodo.24766671-the-rank-nine-ferrers-question-of-jin-ning-xu-and-duan-two-families-at-all",
+    "sha256": {
+      "pdf": "996483734c4e35a260ad9b9b2ded488ba03fe68ab46e373191ed972927f3ff2d",
+      "source": "363848cce3a0cdd7b482bfaab94ddc2bf63841e1696dea849f17eb6fc71790ff"
+    },
+    "version": 3,
+    "work": "jin-ning-xu-duan-2026-ferrers-rank-nine-example"
+  },
+  "profile": "mathlib",
+  "schema": "mathesis.paper-harness-bootstrap.v1"
+}

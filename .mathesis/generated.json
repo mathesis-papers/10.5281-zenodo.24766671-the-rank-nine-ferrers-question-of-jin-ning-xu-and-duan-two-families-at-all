@@ -1,0 +1,40 @@
+{
+  "generated_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "LICENSES/CC-BY-4.0.txt",
+    "README.md",
+    "formalization/nodes.json",
+    "manuscript/README.md",
+    "manuscript/SHA256SUMS",
+    "manuscript/checker.txt",
+    "manuscript/metadata.json",
+    "manuscript/note.tex",
+    "manuscript/verify.py",
+    "manuscript/verify_families.py",
+    "paper.json",
+    "paper.pdf",
+    "source.archive"
+  ],
+  "generator_version": "0.1.0",
+  "sha256": {
+    "CHANGELOG.md": "268f065816ceb7479fb722f8459ca2baa5226f20d013c1e7780c755770095e6f",
+    "CITATION.cff": "1487df65165d8f84e97314662ad0d032f97430f3f7c785b13e0c7481ff97911a",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
+    "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "README.md": "485765733b58eacf1c4932bc07f871917904ee66b675b08a79fa60474e094f5d",
+    "formalization/nodes.json": "ff0690554a15d60fb22c401b01e3fe82407ebdb431abb93b08b27212822c8c01",
+    "manuscript/README.md": "c4036314437eb4791b936a48097595f10fd8a0b5de0bd28b9115e2404cb868f8",
+    "manuscript/SHA256SUMS": "e3c1e007e4040967baf2b21f43143405bf20c2f41f46e3f525c64562deb38a77",
+    "manuscript/checker.txt": "b6178973b1c07077d939332b41e5250eec257abeb323cfac8d08be5e8d4cd368",
+    "manuscript/metadata.json": "896f7d1bc831cef3aef6e98532493c2c33b5308947dad578ae28094a35fa50b8",
+    "manuscript/note.tex": "4e37f91a5583ad5b64a80c740a19f4e2faef3451ba69ed84f913f3a1eb45b3a6",
+    "manuscript/verify.py": "440912c9ae5eae14cf9e21da5e8d221b464ca14dff244dd94fcfb169e232bf1d",
+    "manuscript/verify_families.py": "7de6b4537a1e7fc185441fc0700e3066fd9cd6905884aebd25d5607a8b881b4d",
+    "paper.json": "90229ecd099b84c2139af23c2c48abaafb8a4ba525de3506071c04fd89124799",
+    "paper.pdf": "996483734c4e35a260ad9b9b2ded488ba03fe68ab46e373191ed972927f3ff2d",
+    "source.archive": "363848cce3a0cdd7b482bfaab94ddc2bf63841e1696dea849f17eb6fc71790ff"
+  },
+  "snapshot_identity": "e15628c7f103adb7c0877531f295d2a739bc9685f7e98161520836d625541705"
+}

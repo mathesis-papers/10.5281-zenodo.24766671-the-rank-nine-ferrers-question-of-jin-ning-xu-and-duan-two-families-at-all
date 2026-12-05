@@ -1,0 +1,102 @@
+% Mathesis LaTeX template for research papers and short notes.
+% Shared typography: A4, 11pt, one column, 1in margins, Latin Modern,
+% and a common counter for mathematical environments.
+% Replace the upper-case placeholders and adapt the sections to the argument.
+% There is no required page count, section count or coverage table.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Ferrers diagram rank-metric codes; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% The title states the result and the question it answers.
+\title{The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{1 December 2026}
+\newcommand{\FF}{\mathbb F}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% State the question, principal result, exact scope and proof idea.
+% Mention formal verification here only when it is part of the contribution.
+The example in Problem~1 of Jin, Ning, Xu and Duan (arXiv:2611.19070v1, \S4, p.~18) asks for an optimal rank-distance-nine code on $[[2,3,4,4]]_3$ over each finite field of odd order greater than three. We construct an optimal $27$-dimensional code over every finite field. At every block size and distance, our construction also works for two short blocks if the interval between their heights, in block units, contains a multiple of a nontrivial divisor of the number of blocks. For several short blocks it suffices that their number is at most such a divisor and all but the last short height are multiples of it. The proof interpolates a linearized polynomial separately in each residue class of Frobenius exponents.
+\end{abstract}
+
+\section{Diagrams and optimality}
+Fix a block size $e\ge1$. The diagram $[[h_1,\ldots,h_m]]_e$ has $me$ rows and $m$ blocks of $e$ consecutive columns, with height $eh_i$ in the $i$th block; entries below each column height are zero. Let $1\le h_1\le\cdots\le h_s<m$ be the short heights in block units and set $h_i=m$ for $i>s$. For $1\le d\le me$ put $k=me-d+1$ and let $N_j$ count the dots in the first $j$ columns, with $N_0=0$. Projection onto the first $k$ columns of a supported linear code of minimum rank distance at least $d$ is injective, since a matrix vanishing there has at most $d-1$ nonzero columns. Thus its dimension is at most $N_k$; attaining $N_k$ makes the code optimal \cite[Theorem~1]{es}.
+
+\begin{theorem}\label{thm:main}
+Suppose either
+\begin{enumerate}
+\item $s=2$ and $[h_1,h_2]$ contains a multiple of a divisor $\ell>1$ of $m$; or
+\item there is a divisor $\ell$ of $m$ with $s\le\ell$ and $\ell\mid h_i$ for all $i<s$.
+\end{enumerate}
+Then for every prime power $q$, every $e\ge1$, and every $1\le d\le me$, the diagram supports an $\FF_q$-linear code of dimension $N_k$ and minimum rank distance exactly $d$. The same conclusion holds at $e=1$ whenever $s=2$ and $h_1<h_2$. For fixed $q,e$ and diagram, the codes can be chosen nested as $k$ increases, and projection to the first $k$ columns is an isomorphism onto all allowed entries there.
+\end{theorem}
+
+\begin{proof}
+Put $F=\FF_q$, $K=\FF_{q^e}$, and $E=\FF_{q^{me}}$. We choose $K$-independent input vectors $u_1,\ldots,u_s$ in $E$ and nested $K$-subspaces $U_i\subset E$ with $\dim_K U_i=h_i$. Extend the input vectors to an ordered $K$-basis of $E$ and choose an ordered output $K$-basis adapted to the $U_i$. Expand each basis vector by multiplication with a fixed ordered $F$-basis of $K$. The matrix of an $F$-linear map in these input and output bases has the required support if it sends $u_iK$ into $U_i$ for $i\le s$.
+
+We use the $F$-linear maps $f(x)=\sum_{j=0}^{k-1} a_j x^{q^j}$ on $E$, with $a_j\in E$. For $0\le r<e$ let $J_r=\{j:0\le j<k,\ j\equiv r\pmod e\}$ and put $t=|J_r|$. In this group require
+\begin{equation}\label{eq:eval}
+Y_i:=\sum_{j\in J_r} a_j u_i^{q^j}\in U_i \qquad(1\le i\le s).
+\end{equation}
+Indeed $f(u_i z)=\sum_r z^{q^r}Y_i$ for $z\in K$, using the $Y_i$ of each group in its summand. Empty groups have no parameters.
+
+For $t>0$ let $p=\min(t,s)$. The first $p$ evaluations in \eqref{eq:eval} give a surjection $E^t\to E^p$. Its square submatrix on the first $p$ coefficients is invertible: a dependence would give a nonzero $K$-linear polynomial $\sum_{a=0}^{p-1} b_a x^{q^{ea}}$ vanishing on the $p$ independent vectors $u_i^{q^r}$. Their $K$-span has $q^{ep}$ elements, exceeding the polynomial's degree. We next choose the inputs and output flag so that when $t<s$ the remaining evaluations automatically satisfy \eqref{eq:eval}.
+
+In case (1), put $M=\FF_{q^{e\ell}}\subset E$ and take $u_1=1$, $u_2=b\in M\setminus K$. Choose an $M$-subspace $V$ whose $K$-dimension is a multiple of $\ell$ in $[h_1,h_2]$, and choose $U_1\subseteq V\subseteq U_2$. The only case with a remaining evaluation is $t=1$. Then $Y_2=b^{q^r}Y_1\in V$ because $b^{q^r}\in M$. For the additional case $e=1$, $s=2$, $h_1<h_2$, take $b$ of degree $m$ over $K$, take $U_1$ spanned by $1,b,\ldots,b^{h_1-1}$ and choose $U_2$ containing $1,b,\ldots,b^{h_1}$. Now $r=0$ and $bU_1\subseteq U_2$, again giving the redundancy.
+
+In case (2), put $M=\FF_{q^{e\ell}}\subset E$ and take the $u_i$ in $M$. Choose the $U_i$ for $i<s$ as nested $M$-subspaces of the prescribed dimensions and extend to any $K$-subspace $U_s$ of dimension $h_s$. For $t<s$, the first $t$ evaluations determine the $t$ coefficients by an invertible matrix over $M$. Every subsequent evaluation is therefore an $M$-linear combination of the first $t$, all of which lie in the $M$-space $U_t\subseteq U_i$ for $i>t$. This establishes the redundancy in case (2).
+
+The group contributes $me(t-p)+e\sum_{i=1}^p h_i$ dimensions: it is the inverse image of $\prod_{i=1}^p U_i$ under a surjective $E$-linear map. Its first $s$ indices each account for the height of one successive short block, and each later index accounts for a full column. Summing over $r$ gives dimension $N_k$, since index $r+(i-1)e$ corresponds to column $r+1+(i-1)e$. A nonzero $f$ has degree at most $q^{k-1}$, so its kernel has $F$-dimension at most $k-1$ and its rank is at least $d$ \cite{gab}. This also proves injectivity of the coefficient-to-matrix map. Projection onto the first $k-1$ columns has nonzero kernel by $N_{k-1}<N_k$; a nonzero matrix in that kernel has rank at most $d$ and hence exactly $d$. Projection to the first $k$ columns is now a linear isomorphism by equality of dimensions. Finally, extension by a zero coefficient keeps every condition \eqref{eq:eval}, giving the nesting.
+\end{proof}
+
+\begin{corollary}\label{cor:nine}
+For every finite field, $[[2,3,4,4]]_e$ admits optimal codes at every block size and distance; at $e=3$ and $d=9$ the dimension is $6+6+6+9=27$.
+\end{corollary}
+\begin{proof}
+Use Theorem~\ref{thm:main}(2) with $m=4$ and $\ell=2$. For $e=3$ and $d=9$, the first $k=4$ columns have the stated heights.
+\end{proof}
+
+\clearpage
+\section{Scope and verification}
+For the posed example, the sufficient inequality of Jin et al.\ \cite[Proposition~3.12]{jnxd} fails ($3+2>4$). Neri and Stanojkovski \cite[Theorem~4.2]{ns} cover $[[2,3,4,4]]_{2^h}$ in characteristic two: its $2$-contraction is $(2,3,4,4)$ and its order is $2^{h+2}$. Jin et al.\ \cite[Theorem~3.4]{jnxd} extend this coverage to every $e$ in characteristic two. The full-column result of Etzion and Silberstein \cite{es}, quoted as Proposition~2.6 in \cite{jnxd}, gives $d\le2e+1$ over every field. The block diagonal lengths $1,2,3,4$ in Calderini, Messia and Neri's MSRD-constructibility test \cite[Definition~3.7]{cmn} give $3(4+1)=15<27$ for $e=3,d=9$. For $[[3,4,6,6,6,6]]_e$, case (1) applies with $\ell=2$ and case (2) with $\ell=3$. Case (2) applies to $[[3,6,7,9,9,9,9,9,9]]_e$ with $\ell=3$, even though $7$ is not divisible by $3$; Jin et al.\ \cite[Theorem~3.4]{jnxd} already cover this family with $P=9$ in characteristic three, so the extension beyond that result is to characteristic other than three. These families do not exhaust the diagrams in Problem~1; the unequal-Jordan-block question in Problem~2 is separate.
+
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/Combinatorics/SubspaceCodes/FerrersRankNine.lean\#L479}{\texttt{problem1\_rank\_nine}} proves existence, exact distance and optimality in Corollary~\ref{cor:nine} for $e=3$, $d=9$ and odd $q>3$. The written proof covers the unrestricted corollary and Theorem~\ref{thm:main}. The accompanying Python checks compute generator support, dimension and words attaining the target rank for selected diagrams over $\FF_2$.
+
+\begin{thebibliography}{9}
+% Give checked bibliographic details. Use an actual DOI/arXiv identifier when
+% available, or an ISBN/stable URL with an entry number or version as needed.
+% OEIS entries, MathOverflow questions and problem collections may use URLs.
+\bibitem{jnxd} Y.~Jin, Y.~Ning, D.~Xu and C.~Duan. New constructions of optimal Ferrers diagram rank-metric codes for quasi-block monotone Ferrers diagrams. \href{https://arxiv.org/abs/2611.19070v1}{arXiv:2611.19070v1}, 2026.
+\bibitem{es} T.~Etzion and N.~Silberstein. Error-correcting codes in projective spaces via rank-metric codes and Ferrers diagrams. \emph{IEEE Trans. Inform. Theory} 55(7):2909--2919, 2009. \href{https://doi.org/10.1109/TIT.2009.2021376}{doi:10.1109/TIT.2009.2021376}.
+\bibitem{gab} E.~M.~Gabidulin. Theory of codes with maximum rank distance. \emph{Problems Inform. Transmission} 21(1):1--12, 1985.
+\bibitem{cmn} M.~Calderini, M.~Messia and A.~Neri. On the Etzion--Silberstein conjecture for block Ferrers diagrams. \href{https://arxiv.org/abs/2607.08239v1}{arXiv:2607.08239v1}, 2026.
+\bibitem{ns} A.~Neri and M.~Stanojkovski. A proof of the Etzion--Silberstein conjecture for monotone and MDS-constructible Ferrers diagrams. \emph{J. Combin. Theory Ser. A} 208 (2024), 105937. \href{https://doi.org/10.1016/j.jcta.2024.105937}{doi:10.1016/j.jcta.2024.105937}; \href{https://arxiv.org/abs/2306.16407v2}{arXiv:2306.16407v2}.
+\end{thebibliography}
+% Alternatively replace the thebibliography environment above with BibTeX:
+% \bibliographystyle{amsplain}
+% \bibliography{references}
+
+\smallskip
+% Our short notes use CC BY 4.0. For other manuscripts, use the authors'
+% actual approved licence and update the PDF metadata above accordingly.
+\noindent\small Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

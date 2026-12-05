@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:jin-ning-xu-duan-2026-ferrers-rank-nine-example:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/Combinatorics/SubspaceCodes/FerrersRankNine.lean#L479"
+      },
+      "lineage": "collected:jin-ning-xu-duan-2026-ferrers-rank-nine-example:s1",
+      "macros": {
+        "\\FF": "\\mathbb F"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "jin-ning-xu-duan-2026-ferrers-rank-nine-example",
+      "scope": "in_scope",
+      "statement": "Suppose either\n\\begin{enumerate}\n\\item $s=2$ and $[h_1,h_2]$ contains a multiple of a divisor $\\ell>1$ of $m$; or\n\\item there is a divisor $\\ell$ of $m$ with $s\\le\\ell$ and $\\ell\\mid h_i$ for all $i<s$.\n\\end{enumerate}\nThen for every prime power $q$, every $e\\ge1$, and every $1\\le d\\le me$, the diagram supports an $\\FF_q$-linear code of dimension $N_k$ and minimum rank distance exactly $d$. The same conclusion holds at $e=1$ whenever $s=2$ and $h_1<h_2$. For fixed $q,e$ and diagram, the codes can be chosen nested as $k$ increases, and projection to the first $k$ columns is an isomorphism onto all allowed entries there.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances",
+      "toolchain": null,
+      "version": 3,
+      "work": "jin-ning-xu-duan-2026-ferrers-rank-nine-example"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:jin-ning-xu-duan-2026-ferrers-rank-nine-example:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ca74b0147c8f6d0262f5ebc31b73b593a858eb4c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ca74b0147c8f6d0262f5ebc31b73b593a858eb4c/D5/S3/Combinatorics/SubspaceCodes/FerrersRankNine.lean#L479"
+      },
+      "lineage": "collected:jin-ning-xu-duan-2026-ferrers-rank-nine-example:s2",
+      "macros": {
+        "\\FF": "\\mathbb F"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "jin-ning-xu-duan-2026-ferrers-rank-nine-example",
+      "scope": "in_scope",
+      "statement": "For every finite field, $[[2,3,4,4]]_e$ admits optimal codes at every block size and distance; at $e=3$ and $d=9$ the dimension is $6+6+6+9=27$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The rank-nine Ferrers question of Jin, Ning, Xu and Duan: two families at all distances",
+      "toolchain": null,
+      "version": 3,
+      "work": "jin-ning-xu-duan-2026-ferrers-rank-nine-example"
+    }
+  ]
+}

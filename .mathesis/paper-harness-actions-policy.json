@@ -1,0 +1,39 @@
+{
+  "app_actor": 5732095,
+  "bootstrap_sha256": "06cf5b9c9ce1ac88fc0c2ed09d52de2f149ab457170432c6d35c01047b4a6f0a",
+  "harness_revision": "7eccaaf39cfc136b7ac516f7017cc637c55c3c5f",
+  "policy": {
+    "conditions": {
+      "workflow_path": {
+        "exclude": [],
+        "include": [
+          ".github/workflows/paper-proof.yml",
+          ".github/workflows/paper-publish.yml"
+        ]
+      }
+    },
+    "enforcement": "active",
+    "name": "Mathesis native paper workflow events",
+    "rules": [
+      {
+        "parameters": {
+          "allowed_events": [
+            "pull_request_target",
+            "push",
+            "workflow_dispatch",
+            "workflow_run"
+          ]
+        },
+        "type": "restrict_action_events"
+      }
+    ]
+  },
+  "provider_repository_id": 1484623003,
+  "repository": "mathesis-papers/10.5281-zenodo.24766671-the-rank-nine-ferrers-question-of-jin-ning-xu-and-duan-two-families-at-all",
+  "schema": "mathesis.paper-harness-actions-policy.v1",
+  "state": "create_attempted",
+  "workflow_sha256": {
+    ".github/workflows/paper-proof.yml": "483660db89755030771b65ce7e842ed198e212223d1c39be8f92f0c50229dc11",
+    ".github/workflows/paper-publish.yml": "9f050750f54488955c2311d2c1a05a0c5e2ab4ad60ea30c9af37fe98ecccfb24"
+  }
+}
